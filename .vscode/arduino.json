@@ -1,0 +1,12 @@
+{
+    "port": "COM17",
+    "board": "megaTinyCore:megaavr:atxy4",
+    "configuration": "chip=3224",
+    "_programmer": "serialupdi57k",
+    "programmer": "serialupdi",
+    "output": "./build",
+    "_extra_flags": "-DMCUNUM=0 -DSMOOTH=0 -DRES=12 -DTYPE=-1 -DDUMMYMCU -DDEBUG",
+    "extra_flags": "-DMCUNUM=_target_ -DSMOOTH=0 -DRES=12 -DTYPE=-1 -DDEBUG", /* for MOKA */
+    "_extra_flags": "-DMCUNUM=_target_ -DSMOOTH=2 -DRES=13 -DTYPE=-1 -DDEBUG", /* for MKV */
+    "targets": "0,1,2,3,4,5"
+}
